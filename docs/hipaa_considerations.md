@@ -26,8 +26,8 @@ Any cross-institutional data sharing requires a BAA (Business Associate Agreemen
 Research use of patient data requires IRB approval or a determination of exemption (e.g., retrospective chart review with de-identified data). This project would qualify for exemption under 45 CFR 46.104(d)(4) as it uses de-identified data only.
 
 ## Applicable Regulations
-- **HIPAA** Privacy Rule (45 CFR 160, 164) — PHI protection
-- **HITECH Act** — Breach notification, meaningful use
-- **21 CFR Part 11** — Electronic records (if FDA-regulated)
-- **FERPA** — If student health data crosses into education records
-- **Georgia HB 2020** — State health information privacy
+- **HIPAA** Privacy Rule (45 CFR 160, 164): PHI protection
+- **HITECH Act**: Breach notification, meaningful use
+- **21 CFR Part 11**: Electronic records (if FDA-regulated)
+- **FERPA**: If student health data crosses into education records
+- **Georgia HB 2020**: State health information privacy
